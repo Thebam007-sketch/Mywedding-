@@ -1,2 +1,0 @@
-# Mywedding-
-wedding invitation
